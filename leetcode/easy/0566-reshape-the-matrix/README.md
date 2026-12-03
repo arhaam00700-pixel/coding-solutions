@@ -45,9 +45,9 @@ Output: [[1,2],[3,4]]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 48.50%)  
-**Memory:** 14.9 MB (beats 84.04%)  
-**Submitted:** 2026-11-24T06:20:39.573Z  
+**Runtime:** 1 ms (beats 53.21%)  
+**Memory:** 15.1 MB (beats 51.09%)  
+**Submitted:** 2026-12-03T17:51:09.452Z  
 
 ```cpp
 class Solution {
@@ -69,6 +69,7 @@ public:
         return ans;
     }
 };
+
 ```
 
 ---
