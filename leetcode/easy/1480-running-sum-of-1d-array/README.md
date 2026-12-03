@@ -46,9 +46,9 @@ Output: [3,4,6,16,17]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 14.35%)  
-**Memory:** 12.6 MB (beats 43.47%)  
-**Submitted:** 2026-11-24T06:17:48.309Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 12.5 MB (beats 41.39%)  
+**Submitted:** 2026-12-03T17:47:04.026Z  
 
 ```cpp
 class Solution {
