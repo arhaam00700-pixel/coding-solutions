@@ -47,8 +47,8 @@ Output: [3,4,6,16,17]
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 12.5 MB (beats 41.39%)  
-**Submitted:** 2026-12-03T17:47:04.026Z  
+**Memory:** 12.3 MB (beats 95.30%)  
+**Submitted:** 2026-12-03T18:02:52.379Z  
 
 ```cpp
 class Solution {
