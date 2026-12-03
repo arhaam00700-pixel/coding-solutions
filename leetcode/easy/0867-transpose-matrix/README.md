@@ -43,7 +43,7 @@ Output: [[1,4],[2,5],[3,6]]
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
 **Memory:** 15.1 MB (beats 49.21%)  
-**Submitted:** 2026-12-03T17:48:56.012Z  
+**Submitted:** 2026-12-03T18:04:21.391Z  
 
 ```cpp
 class Solution {
